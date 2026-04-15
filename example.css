@@ -1,0 +1,14 @@
+h1,h2{
+color:brown;
+font-family: courier;
+font-size: 36;
+background-color:yellow;
+}
+
+.information{
+    background-color:aquamarine;
+}
+#bottom{
+color:purple;
+background-color: orange;
+}
